@@ -1,4 +1,4 @@
-* Inventory
+ Inventory
     - Description: Allows quick lookup of aws/Rightscale instances via their aws UID, private IP or Public IP
     - Dependacies: aws-sdk, right_api_client
     - Routes: `/find`
