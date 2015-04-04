@@ -3,8 +3,8 @@
     - Dependacies: aws-sdk, right_api_client
     - Routes: `/find`
         - Examples:
-            - IP: `curl -X POST -H "Cache-Control: no-cache" -H "Postman-Token: 3180859d-6514-0b5a-987b-29f948f1491a" -H "Content-Type: multipart/form-data -F "identifier=10.183.21.106" http://localhost:4567/find`
-            - UID: `curl -X POST -H "Cache-Control: no-cache" -H "Postman-Token: 3180859d-6514-0b5a-987b-29f948f1491a" -H "Content-Type: multipart/form-data -F "identifier=i-b2fd8361" http://localhost:4567/find`
+            - IP: `curl -X POST -H "Cache-Control: no-cache" -H "Content-Type: multipart/form-data -F "identifier=10.183.21.106" http://localhost:4567/find`
+            - UID: `curl -X POST -H "Cache-Control: no-cache" -H "Content-Type: multipart/form-data -F "identifier=i-b2fd8361" http://localhost:4567/find`
         - Reponse: <pre>{
 "public_ip": "NA",
 "private_ip": "10.183.00.106",
