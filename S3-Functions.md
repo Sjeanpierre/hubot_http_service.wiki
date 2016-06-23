@@ -3,8 +3,8 @@
 *     Description: Checks if a specific file exists in a bucket and copies a file from one bucket location to another.
 *     Dependacies: aws-sdk
 *     Routes: 
-      * /file_exists
-      * /copy_file
+      * /s3/file_exists
+      * /s3/copy_file
 
 ## Examples:
 
