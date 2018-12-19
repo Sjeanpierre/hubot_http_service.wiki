@@ -49,7 +49,7 @@ Response
   "date": "03/31/15 02:06PM",
   "message_id": "8c279622-97a1-5c2b-96e0-dbb750ae5fa5",
   "account": "231133121126",
-  "recipient": "rscrocco@stellarallainces.com",
+  "recipient": "example@example.com",
   "details": {
     "bounce_details": {
       "bounce_reason": "smtp; 554 4.4.7 Message expired: unable to deliver in 840 minutes.<421 4.4.0 Unable to lookup DNS for stellarallainces.com>",
